@@ -36,7 +36,7 @@
   "@id": "https://waliggo-arthur-nehemiah.vercel.app/#person",
   "name": "Arthur Waliggo Nehemiah",
   "url": "https://waliggo-arthur-nehemiah.vercel.app/",
-  "image": "https://waliggo-arthur-nehemiah.vercel.app/homepage-profile.jpg",
+  "image": "https://waliggo-arthur-nehemiah.vercel.app/homepage-profile.png",
   "description": "Software development, technology and creative storytelling."
 }
 </script>
@@ -139,7 +139,7 @@ nav button{white-space:nowrap;padding:8px 10px;font-size:12px}
   <h1 class="hero">Ideas become things when we build.</h1>
   <p class="lede" id="homeIntro">I’m Arthur Waliggo Nehemiah — a growing software developer and creative exploring technology and acting.</p>
   <div class="home-photo-wrap">
-    <img id="homeProfilePhoto" class="home-photo" src="./homepage-profile.jpg" alt="Arthur Waliggo Nehemiah — homepage profile portrait" onerror="this.hidden=true">
+    <img id="homeProfilePhoto" class="home-photo" src="./homepage-profile.png" alt="Arthur Waliggo Nehemiah — homepage profile portrait" onerror="this.hidden=true">
   </div>
   <div class="section box">
     <strong>Ask about my work</strong>
@@ -242,7 +242,7 @@ $('year').textContent = new Date().getFullYear();
 /* The homepage portrait is a repository file in the same folder as index.html.
    Firebase's profilePhotoUrl can override it when an owner sets a custom URL. */
 const homeProfilePhoto = $('homeProfilePhoto');
-homeProfilePhoto.src = './homepage-profile.jpg';
+homeProfilePhoto.src = './homepage-profile.png';
 homeProfilePhoto.hidden = false;
 homeProfilePhoto.addEventListener('error', () => {
   homeProfilePhoto.hidden = true;
